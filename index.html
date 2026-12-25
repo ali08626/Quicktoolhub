@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickTools Hub — 10 Free Online Utility Tools</title>
+  <meta name="description" content="Free local browser tools: QR Code Generator, Word Counter, Password Generator, Age Calculator, Stylish Fonts, Image Compressor, BMI Calculator, Case Converter, Image to PDF, and Text to PDF." />
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .tool-panel {
+      animation: fadeIn 0.22s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+  </style>
+
+  <!-- ===== ADSTERRA POPUNDER / SOCIAL BAR SCRIPT PLACEHOLDER ===== -->
+  <!-- Paste your Adsterra Popunder or Social Bar <script> tag right here -->
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col antialiased selection:bg-blue-100 selection:text-blue-700">
+
+  <!-- Toast Notification (replaces alert/confirm) -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-300 translate-y-2 opacity-0">
+    <div id="toast-content" class="flex items-center gap-2.5 px-4 py-3 rounded-xl shadow-lg text-sm font-medium text-white bg-slate-900">
+      <span id="toast-message">Done!</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center shadow-md shadow-blue-200 shrink-0">
+          <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+          </svg>
+        </div>
+        <div>
+          <h1 class="text-lg sm:text-xl font-extrabold tracking-tight text-slate-900 leading-tight">
+            QuickTools <span class="text-blue-600">Hub</span>
+          </h1>
+          <p class="text-xs text-slate-500 font-medium">10 Free, Fast &amp; Local Browser Utility Tools</p>
+        </div>
+      </div>
+      <span class="hidden sm:inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1.5 rounded-full">
+        <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+        100% Free &amp; Client-Side
+      </span>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 w-full max-w-5xl mx-auto px-4 sm:px-6 py-6">
+
+    <!-- ===== ADSTERRA TOP RESPONSIVE BANNER AD SLOT ===== -->
+    <div id="adsterra-top-banner" class="w-full min-h-[90px] bg-slate-100 border-2 border-dashed border-slate-300 rounded-xl flex flex-col items-center justify-center p-4 mb-6 text-center">
+      <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Advertisement</span>
+      <p class="text-xs sm:text-sm text-slate-500 font-medium">
+        Adsterra Top Responsive Banner Slot (728&times;90 / 320&times;50) &mdash; Paste your ad script here
+      </p>
+    </div>
+
+    <!-- Wrapped Responsive Navigation Tabs for All 10 Tools -->
+    <nav class="flex flex-wrap gap-2 mb-6" aria-label="Utility Tools Tabs">
+      <button type="button" onclick="openTool('qr', this)" class="tab-btn active flex-1 min-w-[130px] flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer bg-blue-600 text-white border-blue-600 shadow-md shadow-blue-200">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z" /></svg>
+        <span class="truncate">QR Generator</span>
+      </button>
+
+      <button type="button" onclick="openTool('word', this)" class="tab-btn flex-1 min-w-[130px] flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer bg-white text-slate-700 border-slate-200 hover:border-blue-400 hover:text-blue-600">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
+        <span class="truncate">Word Counter</span>
+      </button>
+
+      <button type="button" onclick="openTool('pass', this)" class="tab-btn flex-1 min-w-[130px] flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer bg-white text-slate-700 border-slate-200 hover:border-blue-400 hover:text-blue-600">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
+        <span class="truncate">Password Gen</span>
+      </button>
+
+      <button type="button" onclick="openTool('age', this)" class="tab-btn flex-1 min-w-[130px] flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer bg-white text-slate-700 border-slate-200 hover:border-blue-400 hover:text-blue-600">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
+        <span class="truncate">Age Calculator</span>
+      </button>
+
+      <button type="button" onclick="openTool('font', this)" class="tab-btn flex-1 min-w-[130px] flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer bg-white text-slate-700 border-slate-200 hover:border-blue-400 hover:text-blue-600">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-7 6h7" /></svg>
+        <span class="truncate">Stylish Fonts</span>
+      </button>
+
+      <button type="button" onclick="openTool('img', this)" class="tab-btn flex-1 min-w-[130px] flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer bg-white text-slate-700 border-slate-200 hover:border-blue-400 hover:text-blue-600">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
+        <span class="truncate">Img Compressor</span>
+      </button>
+
+      <button type="button" onclick="openTool('bmi', this)" class="tab-btn flex-1 min-w-[130px] flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer bg-white text-slate-700 border-slate-200 hover:border-blue-400 hover:text-blue-600">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+        <span class="truncate">BMI Calculator</span>
+      </button>
+
+      <button type="button" onclick="openTool('case', this)" class="tab-btn flex-1 min-w-[130px] flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer bg-white text-slate-700 border-slate-200 hover:border-blue-400 hover:text-blue-600">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" /></svg>
+        <span class="truncate">Case Converter</span>
+      </button>
+
+      <button type="button" onclick="openTool('img2pdf', this)" class="tab-btn flex-1 min-w-[130px] flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer bg-white text-slate-700 border-slate-200 hover:border-blue-400 hover:text-blue-600">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+        <span class="truncate">Image to PDF</span>
+      </button>
+
+      <button type="button" onclick="openTool('txt2pdf', this)" class="tab-btn flex-1 min-w-[130px] flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer bg-white text-slate-700 border-slate-200 hover:border-blue-400 hover:text-blue-600">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+        <span class="truncate">Text to PDF</span>
+      </button>
+    </nav>
+
+    <!-- Tool Cards Container -->
+    <section class="bg-white border border-slate-200 rounded-2xl shadow-sm p-5 sm:p-8">
+
+      <!-- 1. QR Code Generator -->
+      <div id="tool-qr" class="tool-panel">
+        <div class="mb-5">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Free QR Code Generator</h2>
+          <p class="text-sm text-slate-500 mt-1">Enter any website URL, text, or phone number to generate a high-resolution QR code instantly.</p>
+        </div>
+
+        <div class="space-y-4">
+          <div>
+            <label for="qr-input" class="block text-sm font-semibold text-slate-700 mb-1.5">URL or Text</label>
+            <input
+              type="text"
+              id="qr-input"
+              placeholder="https://example.com or Hello World"
+              class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition"
+              onkeydown="if(event.key==='Enter') generateQR()"
+            />
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            <button type="button" onclick="generateQR()" class="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-[0.98] text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+              Generate QR Code
+            </button>
+            <button type="button" onclick="clearQR()" class="px-4 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-semibold transition cursor-pointer">
+              Clear
+            </button>
+          </div>
+        </div>
+
+        <div id="qr-result" class="hidden mt-6 p-6 bg-slate-50 border border-slate-200 rounded-xl flex flex-col items-center justify-center text-center">
+          <div class="bg-white p-3 rounded-xl border border-slate-200 shadow-sm mb-4">
+            <img
+              id="qr-image"
+              src="https://placehold.co/240x240/f1f5f9/64748b?text=QR+Code"
+              alt="Generated QR Code"
+              class="w-48 h-48 sm:w-56 sm:h-56 object-contain"
+              onerror="this.src='https://placehold.co/240x240/f1f5f9/64748b?text=QR+Error'"
+            />
+          </div>
+          <p id="qr-label" class="text-xs text-slate-500 max-w-md truncate mb-4"></p>
+          <a
+            id="qr-download"
+            href="#"
+            download="quicktools-qrcode.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition shadow-sm"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
+            Download QR Code
+          </a>
+        </div>
+      </div>
+
+      <!-- 2. Word & Character Counter -->
+      <div id="tool-word" class="tool-panel hidden">
+        <div class="mb-5">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Word &amp; Character Counter</h2>
+          <p class="text-sm text-slate-500 mt-1">Type or paste your text below for a live count of words, characters, sentences, and estimated reading time.</p>
+        </div>
+
+        <div class="space-y-4">
+          <div>
+            <div class="flex items-center justify-between mb-1.5">
+              <label for="word-input" class="text-sm font-semibold text-slate-700">Your Text</label>
+              <button type="button" onclick="clearWords()" class="text-xs font-semibold text-blue-600 hover:text-blue-700 cursor-pointer">Clear Text</button>
+            </div>
+            <textarea
+              id="word-input"
+              rows="7"
+              placeholder="Start typing or paste your article, essay, or social media caption here..."
+              oninput="countWords()"
+              class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition resize-y"
+            ></textarea>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1">
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-center">
+              <div id="w-count" class="text-2xl sm:text-3xl font-extrabold text-blue-600">0</div>
+              <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide mt-1">Words</div>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-center">
+              <div id="c-count" class="text-2xl sm:text-3xl font-extrabold text-blue-600">0</div>
+              <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide mt-1">Characters</div>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-center">
+              <div id="s-count" class="text-2xl sm:text-3xl font-extrabold text-blue-600">0</div>
+              <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide mt-1">Sentences</div>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-center">
+              <div id="r-time" class="text-2xl sm:text-3xl font-extrabold text-blue-600">0 min</div>
+              <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide mt-1">Read Time</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Strong Password Generator -->
+      <div id="tool-pass" class="tool-panel hidden">
+        <div class="mb-5">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Strong Password Generator</h2>
+          <p class="text-sm text-slate-500 mt-1">Generate secure, random passwords right in your browser to keep your online accounts safe.</p>
+        </div>
+
+        <div class="space-y-5">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="pass-length" class="text-sm font-semibold text-slate-700">Password Length (6 &ndash; 64)</label>
+              <span id="pass-length-badge" class="text-sm font-bold text-blue-600 bg-blue-50 border border-blue-200 px-2.5 py-0.5 rounded-lg">16</span>
+            </div>
+            <input
+              type="range"
+              id="pass-length-range"
+              min="6"
+              max="64"
+              value="16"
+              oninput="syncPassLength(this.value)"
+              class="w-full accent-blue-600 cursor-pointer"
+            />
+            <input
+              type="number"
+              id="pass-length"
+              min="6"
+              max="64"
+              value="16"
+              oninput="syncPassLength(this.value)"
+              class="mt-2 w-28 px-3 py-2 rounded-xl border border-slate-300 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 cursor-pointer transition">
+              <input type="checkbox" id="inc-upper" checked class="w-4 h-4 accent-blue-600 rounded" />
+              <span class="text-sm font-medium text-slate-700">Uppercase Letters <span class="text-slate-400">(A-Z)</span></span>
+            </label>
+            <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 cursor-pointer transition">
+              <input type="checkbox" id="inc-lower" checked class="w-4 h-4 accent-blue-600 rounded" />
+              <span class="text-sm font-medium text-slate-700">Lowercase Letters <span class="text-slate-400">(a-z)</span></span>
+            </label>
+            <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 cursor-pointer transition">
+              <input type="checkbox" id="inc-nums" checked class="w-4 h-4 accent-blue-600 rounded" />
+              <span class="text-sm font-medium text-slate-700">Numbers <span class="text-slate-400">(0-9)</span></span>
+            </label>
+            <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 cursor-pointer transition">
+              <input type="checkbox" id="inc-syms" checked class="w-4 h-4 accent-blue-600 rounded" />
+              <span class="text-sm font-medium text-slate-700">Symbols <span class="text-slate-400">(!@#$%)</span></span>
+            </label>
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            <button type="button" onclick="generatePassword()" class="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-[0.98] text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+              Generate Password
+            </button>
+            <button type="button" onclick="copyTextValue(document.getElementById('pass-result').textContent, 'Password copied!')" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" /></svg>
+              1-Click Copy
+            </button>
+          </div>
+
+          <div id="pass-result-box" class="hidden p-4 bg-slate-50 border border-slate-200 rounded-xl">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Your Generated Password</div>
+            <div id="pass-result" class="text-lg sm:text-xl font-mono font-bold text-slate-900 break-all select-all"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Exact Age Calculator -->
+      <div id="tool-age" class="tool-panel hidden">
+        <div class="mb-5">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Exact Age Calculator</h2>
+          <p class="text-sm text-slate-500 mt-1">Select your date of birth to find out your exact age in years, months, and days.</p>
+        </div>
+
+        <div class="space-y-4">
+          <div>
+            <label for="dob-input" class="block text-sm font-semibold text-slate-700 mb-1.5">Date of Birth</label>
+            <input
+              type="date"
+              id="dob-input"
+              class="w-full sm:w-72 px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition"
+            />
+          </div>
+
+          <div>
+            <button type="button" onclick="calculateAge()" class="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-[0.98] text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+              Calculate Exact Age
+            </button>
+          </div>
+
+          <div id="age-result" class="hidden mt-4 grid grid-cols-3 gap-3">
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 text-center">
+              <div id="age-years" class="text-2xl sm:text-4xl font-extrabold text-blue-700">0</div>
+              <div class="text-xs font-semibold text-blue-600 uppercase tracking-wide mt-1">Years</div>
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 text-center">
+              <div id="age-months" class="text-2xl sm:text-4xl font-extrabold text-blue-700">0</div>
+              <div class="text-xs font-semibold text-blue-600 uppercase tracking-wide mt-1">Months</div>
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 text-center">
+              <div id="age-days" class="text-2xl sm:text-4xl font-extrabold text-blue-700">0</div>
+              <div class="text-xs font-semibold text-blue-600 uppercase tracking-wide mt-1">Days</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Stylish Font Generator -->
+      <div id="tool-font" class="tool-panel hidden">
+        <div class="mb-5">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Stylish Font Generator</h2>
+          <p class="text-sm text-slate-500 mt-1">Convert text into Unicode Bold, Italic, Monospace, and Script/Cursive styles for Instagram, TikTok, and Discord.</p>
+        </div>
+
+        <div class="space-y-4">
+          <div>
+            <label for="font-input" class="block text-sm font-semibold text-slate-700 mb-1.5">Enter Your Text</label>
+            <input
+              type="text"
+              id="font-input"
+              placeholder="Type your name or bio here..."
+              oninput="renderFancyFonts()"
+              class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition"
+            />
+          </div>
+
+          <div id="font-results" class="space-y-2.5 pt-1"></div>
+        </div>
+      </div>
+
+      <!-- 6. Image Compressor -->
+      <div id="tool-img" class="tool-panel hidden">
+        <div class="mb-5">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Client-Side Image Compressor</h2>
+          <p class="text-sm text-slate-500 mt-1">Compress JPG, PNG, or WebP images locally using the HTML5 Canvas API. Nothing leaves your device.</p>
+        </div>
+
+        <div class="space-y-5">
+          <label for="img-upload" class="flex flex-col items-center justify-center w-full p-6 border-2 border-dashed border-slate-300 rounded-xl bg-slate-50 hover:bg-slate-100 cursor-pointer transition text-center">
+            <svg class="w-8 h-8 text-blue-600 mb-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" /></svg>
+            <span class="text-sm font-semibold text-slate-700">Click to select an image (JPG, PNG, WebP)</span>
+            <span id="img-file-name" class="text-xs text-slate-500 mt-1">No file selected</span>
+            <input type="file" id="img-upload" accept="image/*" class="hidden" onchange="handleImageUpload(event)" />
+          </label>
+
+          <div>
+            <div class="flex items-center justify-between mb-1.5">
+              <label for="img-quality" class="text-sm font-semibold text-slate-700">Compression Quality</label>
+              <span id="img-quality-badge" class="text-sm font-bold text-blue-600 bg-blue-50 border border-blue-200 px-2.5 py-0.5 rounded-lg">70%</span>
+            </div>
+            <input
+              type="range"
+              id="img-quality"
+              min="10"
+              max="95"
+              value="70"
+              oninput="updateImageQuality(this.value)"
+              class="w-full accent-blue-600 cursor-pointer"
+            />
+          </div>
+
+          <div id="img-result" class="hidden p-5 bg-slate-50 border border-slate-200 rounded-xl space-y-4">
+            <div class="grid grid-cols-3 gap-3 text-center">
+              <div class="bg-white border border-slate-200 rounded-xl p-3">
+                <div class="text-[11px] font-bold uppercase text-slate-400">Original</div>
+                <div id="img-orig-size" class="text-sm sm:text-base font-bold text-slate-800 mt-0.5">0 KB</div>
+              </div>
+              <div class="bg-white border border-slate-200 rounded-xl p-3">
+                <div class="text-[11px] font-bold uppercase text-slate-400">Compressed</div>
+                <div id="img-new-size" class="text-sm sm:text-base font-bold text-emerald-600 mt-0.5">0 KB</div>
+              </div>
+              <div class="bg-white border border-slate-200 rounded-xl p-3">
+                <div class="text-[11px] font-bold uppercase text-slate-400">Saved</div>
+                <div id="img-saved-pct" class="text-sm sm:text-base font-bold text-blue-600 mt-0.5">0%</div>
+              </div>
+            </div>
+
+            <div class="flex flex-col items-center">
+              <img id="img-preview" src="" alt="Compressed Preview" class="max-h-64 w-auto rounded-xl border border-slate-200 shadow-sm mb-4 bg-white" />
+              <a
+                id="img-download"
+                href="#"
+                download="compressed-image.jpg"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition shadow-sm"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
+                Download Compressed Image
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. BMI Calculator -->
+      <div id="tool-bmi" class="tool-panel hidden">
+        <div class="mb-5">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">BMI Calculator (Metric)</h2>
+          <p class="text-sm text-slate-500 mt-1">Calculate your Body Mass Index (BMI) in kg &amp; cm and check your health category.</p>
+        </div>
+
+        <div class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="bmi-cm" class="block text-sm font-semibold text-slate-700 mb-1.5">Height (cm)</label>
+              <input type="number" id="bmi-cm" placeholder="e.g. 175" min="50" max="300" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+            </div>
+            <div>
+              <label for="bmi-kg" class="block text-sm font-semibold text-slate-700 mb-1.5">Weight (kg)</label>
+              <input type="number" id="bmi-kg" placeholder="e.g. 70" min="10" max="500" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+            </div>
+          </div>
+
+          <button type="button" onclick="calculateBMI()" class="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-[0.98] text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+            Calculate BMI
+          </button>
+
+          <div id="bmi-result" class="hidden mt-4 p-6 bg-slate-50 border border-slate-200 rounded-xl text-center">
+            <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Your BMI Score</div>
+            <div id="bmi-score" class="text-4xl font-extrabold text-blue-600 my-1">0.0</div>
+            <span id="bmi-category" class="inline-block px-3.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-700 mt-1">Normal weight</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8. Case Converter -->
+      <div id="tool-case" class="tool-panel hidden">
+        <div class="mb-5">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Case Converter</h2>
+          <p class="text-sm text-slate-500 mt-1">Convert text between UPPERCASE, lowercase, Title Case, and Sentence case in one click.</p>
+        </div>
+
+        <div class="space-y-4">
+          <textarea
+            id="case-input"
+            rows="6"
+            placeholder="Paste or type your text here to convert its case..."
+            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition resize-y"
+          ></textarea>
+
+          <div class="flex flex-wrap gap-2">
+            <button type="button" onclick="convertCase('upper')" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-blue-600 hover:text-white text-slate-700 text-xs sm:text-sm font-semibold transition cursor-pointer">UPPERCASE</button>
+            <button type="button" onclick="convertCase('lower')" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-blue-600 hover:text-white text-slate-700 text-xs sm:text-sm font-semibold transition cursor-pointer">lowercase</button>
+            <button type="button" onclick="convertCase('title')" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-blue-600 hover:text-white text-slate-700 text-xs sm:text-sm font-semibold transition cursor-pointer">Title Case</button>
+            <button type="button" onclick="convertCase('sentence')" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-blue-600 hover:text-white text-slate-700 text-xs sm:text-sm font-semibold transition cursor-pointer">Sentence case</button>
+          </div>
+
+          <div class="flex flex-wrap gap-3 pt-1">
+            <button type="button" onclick="copyTextValue(document.getElementById('case-input').value, 'Converted text copied!')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+              Copy Text
+            </button>
+            <button type="button" onclick="document.getElementById('case-input').value=''" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-semibold transition cursor-pointer">
+              Clear
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9. Image to PDF (100% Local PDF 1.4 Generator) -->
+      <div id="tool-img2pdf" class="tool-panel hidden">
+        <div class="mb-5">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Image to PDF (100% Local)</h2>
+          <p class="text-sm text-slate-500 mt-1">Select one or more JPG, PNG, or WebP images. They are converted locally on HTML5 Canvas and combined into a multi-page PDF with zero uploads.</p>
+        </div>
+
+        <div class="space-y-4">
+          <label for="pdf-images" class="flex flex-col items-center justify-center w-full p-6 border-2 border-dashed border-slate-300 rounded-xl bg-slate-50 hover:bg-slate-100 cursor-pointer transition text-center">
+            <svg class="w-8 h-8 text-blue-600 mb-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
+            <span class="text-sm font-semibold text-slate-700">Click to select multiple images (JPG, PNG, WebP)</span>
+            <span id="pdf-images-count" class="text-xs text-slate-500 mt-1">No images selected</span>
+            <input type="file" id="pdf-images" accept="image/*" multiple class="hidden" onchange="updatePdfImageCount(this)" />
+          </label>
+
+          <button type="button" onclick="imagesToPDF()" class="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-[0.98] text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+            Create &amp; Download PDF
+          </button>
+
+          <div id="img2pdf-status" class="hidden p-4 bg-blue-50 border border-blue-200 rounded-xl text-sm text-blue-800 font-medium"></div>
+        </div>
+      </div>
+
+      <!-- 10. Text to PDF (100% Local PDF 1.4 Generator) -->
+      <div id="tool-txt2pdf" class="tool-panel hidden">
+        <div class="mb-5">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Text to PDF (100% Local)</h2>
+          <p class="text-sm text-slate-500 mt-1">Create a clean, multi-page PDF document from plain text with automatic line wrapping directly in your browser (best for English/Latin text).</p>
+        </div>
+
+        <div class="space-y-4">
+          <div>
+            <label for="pdf-title" class="block text-sm font-semibold text-slate-700 mb-1.5">Document Title (Optional)</label>
+            <input
+              type="text"
+              id="pdf-title"
+              placeholder="e.g. Project Notes"
+              class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+          </div>
+
+          <div>
+            <label for="pdf-text" class="block text-sm font-semibold text-slate-700 mb-1.5">Text Content</label>
+            <textarea
+              id="pdf-text"
+              rows="7"
+              placeholder="Write or paste your document content here..."
+              class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 resize-y"
+            ></textarea>
+          </div>
+
+          <button type="button" onclick="textToPDF()" class="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-[0.98] text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+            Create &amp; Download PDF
+          </button>
+
+          <div id="txt2pdf-status" class="hidden p-4 bg-blue-50 border border-blue-200 rounded-xl text-sm text-blue-800 font-medium"></div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ===== ADSTERRA NATIVE BANNER AD SLOT ===== -->
+    <div id="adsterra-native-banner" class="w-full min-h-[120px] bg-slate-100 border-2 border-dashed border-slate-300 rounded-xl flex flex-col items-center justify-center p-5 mt-6 text-center">
+      <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Advertisement</span>
+      <p class="text-xs sm:text-sm text-slate-500 font-medium">
+        Adsterra Native Banner Ad Slot &mdash; Paste your Native Banner code here (High CTR placement below tool results)
+      </p>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 mt-10">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+      <p>&copy; 2026 <strong class="text-slate-700">QuickTools Hub</strong>. All rights reserved.</p>
+      <p>All 10 tools run securely in your browser. No files or text are stored on our servers.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Helper: Non-blocking toast notification (never uses alert/confirm)
+    let toastTimer;
+    function showToast(message, isError = false) {
+      const toast = document.getElementById('toast');
+      const content = document.getElementById('toast-content');
+      const msg = document.getElementById('toast-message');
+      msg.textContent = message;
+      content.className = isError
+        ? 'flex items-center gap-2.5 px-4 py-3 rounded-xl shadow-lg text-sm font-medium text-white bg-red-600'
+        : 'flex items-center gap-2.5 px-4 py-3 rounded-xl shadow-lg text-sm font-medium text-white bg-slate-900';
+      toast.classList.remove('hidden');
+      requestAnimationFrame(() => toast.classList.remove('translate-y-2', 'opacity-0'));
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('translate-y-2', 'opacity-0');
+        setTimeout(() => toast.classList.add('hidden'), 300);
+      }, 2800);
+    }
+
+    // Helper: Reliable clipboard copy using execCommand
+    function copyTextValue(text, successMsg = 'Copied to clipboard!') {
+      if (!text) {
+        showToast('Nothing to copy yet.', true);
+        return;
+      }
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      tempInput.style.position = 'fixed';
+      tempInput.style.left = '-9999px';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (err) {
+        showToast('Could not copy text.', true);
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // Tab Switching Logic
+    function openTool(toolId, clickedBtn) {
+      document.querySelectorAll('.tool-panel').forEach(panel => panel.classList.add('hidden'));
+      const target = document.getElementById('tool-' + toolId);
+      if (target) target.classList.remove('hidden');
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('active', 'bg-blue-600', 'text-white', 'border-blue-600', 'shadow-md', 'shadow-blue-200');
+        btn.classList.add('bg-white', 'text-slate-700', 'border-slate-200');
+      });
+
+      clickedBtn.classList.add('active', 'bg-blue-600', 'text-white', 'border-blue-600', 'shadow-md', 'shadow-blue-200');
+      clickedBtn.classList.remove('bg-white', 'text-slate-700', 'border-slate-200');
+    }
+
+    // 1. QR Code Generator
+    function generateQR() {
+      const input = document.getElementById('qr-input').value.trim();
+      if (!input) {
+        showToast('Please enter a URL or text first.', true);
+        return;
+      }
+      const qrUrl = 'https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=10&data=' + encodeURIComponent(input);
+      document.getElementById('qr-image').src = qrUrl;
+      document.getElementById('qr-download').href = qrUrl;
+      document.getElementById('qr-label').textContent = input;
+      document.getElementById('qr-result').classList.remove('hidden');
+      showToast('QR Code generated!');
+    }
+
+    function clearQR() {
+      document.getElementById('qr-input').value = '';
+      document.getElementById('qr-result').classList.add('hidden');
+    }
+
+    // 2. Word & Character Counter
+    function countWords() {
+      const text = document.getElementById('word-input').value;
+      const trimmed = text.trim();
+      const words = trimmed ? trimmed.split(/\s+/).length : 0;
+      const chars = text.length;
+      const sentences = trimmed ? ((trimmed.match(/[.!?]+/g) || []).length || 1) : 0;
+      const readTime = words > 0 ? Math.max(1, Math.ceil(words / 200)) : 0;
+
+      document.getElementById('w-count').textContent = words.toLocaleString();
+      document.getElementById('c-count').textContent = chars.toLocaleString();
+      document.getElementById('s-count').textContent = sentences.toLocaleString();
+      document.getElementById('r-time').textContent = readTime + ' min';
+    }
+
+    function clearWords() {
+      document.getElementById('word-input').value = '';
+      countWords();
+    }
+
+    // 3. Strong Password Generator
+    function syncPassLength(val) {
+      const num = Math.min(64, Math.max(6, parseInt(val, 10) || 16));
+      document.getElementById('pass-length').value = num;
+      document.getElementById('pass-length-range').value = num;
+      document.getElementById('pass-length-badge').textContent = num;
+    }
+
+    function generatePassword() {
+      const length = Math.min(64, Math.max(6, parseInt(document.getElementById('pass-length').value, 10) || 16));
+      let charset = '';
+      if (document.getElementById('inc-upper').checked) charset += 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+      if (document.getElementById('inc-lower').checked) charset += 'abcdefghijklmnopqrstuvwxyz';
+      if (document.getElementById('inc-nums').checked) charset += '0123456789';
+      if (document.getElementById('inc-syms').checked) charset += '!@#$%^&*()_+-=[]{}|;:,.<>?';
+
+      if (!charset) {
+        showToast('Please select at least one character type.', true);
+        return;
+      }
+
+      let password = '';
+      if (window.crypto && window.crypto.getRandomValues) {
+        const randomValues = new Uint32Array(length);
+        window.crypto.getRandomValues(randomValues);
+        for (let i = 0; i < length; i++) password += charset[randomValues[i] % charset.length];
+      } else {
+        for (let i = 0; i < length; i++) password += charset.charAt(Math.floor(Math.random() * charset.length));
+      }
+
+      document.getElementById('pass-result').textContent = password;
+      document.getElementById('pass-result-box').classList.remove('hidden');
+      showToast('Strong password generated!');
+    }
+
+    // 4. Exact Age Calculator
+    function calculateAge() {
+      const dobVal = document.getElementById('dob-input').value;
+      if (!dobVal) {
+        showToast('Please select your date of birth.', true);
+        return;
+      }
+      const dob = new Date(dobVal + 'T00:00:00');
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+
+      if (dob > today) {
+        showToast('Date of birth cannot be in the future.', true);
+        return;
+      }
+
+      let years = today.getFullYear() - dob.getFullYear();
+      let months = today.getMonth() - dob.getMonth();
+      let days = today.getDate() - dob.getDate();
+
+      if (days < 0) {
+        months--;
+        days += new Date(today.getFullYear(), today.getMonth(), 0).getDate();
+      }
+      if (months < 0) {
+        years--;
+        months += 12;
+      }
+
+      document.getElementById('age-years').textContent = years;
+      document.getElementById('age-months').textContent = months;
+      document.getElementById('age-days').textContent = days;
+      document.getElementById('age-result').classList.remove('hidden');
+      showToast('Age calculated!');
+    }
+
+    // 5. Stylish Font Generator (Bold, Italic, Monospace, Script/Cursive)
+    const normalAlphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
+    const fontStyles = [
+      {
+        name: 'Bold Sans',
+        map: '𝗔𝗕𝗖𝗗𝗘𝗙𝗚𝗛𝗜𝗝𝗞𝗟𝗠𝗡𝗢𝗣𝗤𝗥𝗦𝗧𝗨𝗩𝗪𝗫𝗬𝗭𝗮𝗯𝗰𝗱𝗲𝗳𝗴𝗵𝗶𝗷𝗸𝗹𝗺𝗻𝗼𝗽𝗾𝗿𝘀𝘁𝘂𝘃𝘄𝘅𝘆𝘇𝟬𝟭𝟮𝟯𝟰𝟱𝟲𝟳𝟴𝟵'
+      },
+      {
+        name: 'Italic Bold',
+        map: '𝘼𝘽𝘾𝘿𝙀𝙁𝙂𝙃𝙄𝙅𝙆𝙇𝙈𝙉𝙊𝙋𝙌𝙍𝙎𝙏𝙐𝙑𝙒𝙓𝙔𝙕𝙖𝙗𝙘𝙙𝙚𝙛𝙜𝙝𝙞𝙟𝙠𝙡𝙢𝙣𝙤𝙥𝙦𝙧𝙨𝙩𝙪𝙫𝙬𝙭𝙮𝙯0123456789'
+      },
+      {
+        name: 'Monospace',
+        map: '𝙰𝙱𝙲𝙳𝙴𝙵𝙶𝙷𝙸𝙹𝙺𝙻𝙼𝙽𝙾𝙿𝚀𝚁𝚂𝚃𝚄𝚅𝚆𝚇𝚈𝚉𝚊𝚋𝚌𝚍𝚎𝚏𝚐𝚑𝚒𝚓𝚔𝚕𝚖𝚗𝚘𝚙𝚚𝚛𝚜𝚝𝚞𝚟𝚠𝚡𝚢𝚣𝟶𝟷𝟸𝟹𝟺𝟻𝟼𝟽𝟾𝟿'
+      },
+      {
+        name: 'Script Cursive',
+        map: '𝒜ℬ𝒞𝒟ℰℱ𝒢ℋℐ𝒥𝒦ℒℳ𝒩𝒪𝒫𝒬ℛ𝒮𝒯𝒰𝒱𝒲𝒳𝒴𝒵𝒶𝒷𝒸𝒹ℯ𝒻ℊ𝒽𝒾𝒿𝓀𝓁𝓂𝓃ℴ𝓅𝓆𝓇𝓈𝓉𝓊𝓋𝓌𝓍𝓎𝓏0123456789'
+      }
+    ];
+
+    function transformFont(text, mapStr) {
+      const mapChars = Array.from(mapStr);
+      return Array.from(text).map(ch => {
+        const idx = normalAlphabet.indexOf(ch);
+        return idx !== -1 && mapChars[idx] ? mapChars[idx] : ch;
+      }).join('');
+    }
+
+    function renderFancyFonts() {
+      const raw = document.getElementById('font-input').value || 'QuickTools Hub';
+      const container = document.getElementById('font-results');
+      container.innerHTML = '';
+
+      fontStyles.forEach(style => {
+        const converted = transformFont(raw, style.map);
+        const row = document.createElement('div');
+        row.className = 'flex items-center justify-between gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200';
+
+        const left = document.createElement('div');
+        left.className = 'min-w-0';
+        const label = document.createElement('div');
+        label.className = 'text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-0.5';
+        label.textContent = style.name;
+        const val = document.createElement('div');
+        val.className = 'text-base sm:text-lg text-slate-900 break-all';
+        val.textContent = converted;
+        left.appendChild(label);
+        left.appendChild(val);
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'shrink-0 px-3.5 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition cursor-pointer';
+        btn.textContent = 'Copy';
+        btn.onclick = () => copyTextValue(converted, style.name + ' copied!');
+
+        row.appendChild(left);
+        row.appendChild(btn);
+        container.appendChild(row);
+      });
+    }
+
+    // 6. Client-Side Image Compressor
+    let currentImageObj = null;
+    let currentOrigSize = 0;
+
+    function formatBytes(bytes) {
+      if (bytes < 1024) return bytes + ' B';
+      if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+      return (bytes / (1024 * 1024)).toFixed(2) + ' MB';
+    }
+
+    function handleImageUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      document.getElementById('img-file-name').textContent = file.name;
+      currentOrigSize = file.size;
+
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const img = new Image();
+        img.onload = function() {
+          currentImageObj = img;
+          compressCurrentImage();
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function updateImageQuality(val) {
+      document.getElementById('img-quality-badge').textContent = val + '%';
+      if (currentImageObj) compressCurrentImage();
+    }
+
+    function compressCurrentImage() {
+      if (!currentImageObj) return;
+      const quality = (parseInt(document.getElementById('img-quality').value, 10) || 70) / 100;
+      const canvas = document.createElement('canvas');
+      canvas.width = currentImageObj.naturalWidth || currentImageObj.width;
+      canvas.height = currentImageObj.naturalHeight || currentImageObj.height;
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.drawImage(currentImageObj, 0, 0);
+
+      const dataUrl = canvas.toDataURL('image/jpeg', quality);
+      const base64Length = dataUrl.length - 'data:image/jpeg;base64,'.length;
+      const approxBytes = Math.round(base64Length * 0.75);
+      const savedPct = currentOrigSize > 0 ? Math.max(0, Math.round((1 - approxBytes / currentOrigSize) * 100)) : 0;
+
+      document.getElementById('img-orig-size').textContent = formatBytes(currentOrigSize);
+      document.getElementById('img-new-size').textContent = formatBytes(approxBytes);
+      document.getElementById('img-saved-pct').textContent = savedPct + '%';
+      document.getElementById('img-preview').src = dataUrl;
+      document.getElementById('img-download').href = dataUrl;
+      document.getElementById('img-result').classList.remove('hidden');
+    }
+
+    // 7. BMI Calculator (Metric kg & cm)
+    function calculateBMI() {
+      const cm = parseFloat(document.getElementById('bmi-cm').value);
+      const kg = parseFloat(document.getElementById('bmi-kg').value);
+      if (!cm || !kg || cm <= 0 || kg <= 0) {
+        showToast('Please enter valid height and weight.', true);
+        return;
+      }
+      const m = cm / 100;
+      const bmi = kg / (m * m);
+      const rounded = bmi.toFixed(1);
+      const catEl = document.getElementById('bmi-category');
+
+      if (bmi < 18.5) {
+        catEl.textContent = 'Underweight';
+        catEl.className = 'inline-block px-3.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-700 mt-1';
+      } else if (bmi < 25) {
+        catEl.textContent = 'Normal weight';
+        catEl.className = 'inline-block px-3.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-700 mt-1';
+      } else if (bmi < 30) {
+        catEl.textContent = 'Overweight';
+        catEl.className = 'inline-block px-3.5 py-1 rounded-full text-xs font-bold bg-orange-100 text-orange-700 mt-1';
+      } else {
+        catEl.textContent = 'Obese';
+        catEl.className = 'inline-block px-3.5 py-1 rounded-full text-xs font-bold bg-red-100 text-red-700 mt-1';
+      }
+
+      document.getElementById('bmi-score').textContent = rounded;
+      document.getElementById('bmi-result').classList.remove('hidden');
+      showToast('BMI calculated!');
+    }
+
+    // 8. Case Converter
+    function convertCase(type) {
+      const el = document.getElementById('case-input');
+      let text = el.value;
+      if (!text) {
+        showToast('Please enter some text first.', true);
+        return;
+      }
+      if (type === 'upper') text = text.toUpperCase();
+      else if (type === 'lower') text = text.toLowerCase();
+      else if (type === 'title') text = text.toLowerCase().replace(/\b\w/g, c => c.toUpperCase());
+      else if (type === 'sentence') text = text.toLowerCase().replace(/(^\s*\w|[.!?]\s*\w)/g, c => c.toUpperCase());
+
+      el.value = text;
+      showToast('Text converted!');
+    }
+
+    // Zero-Dependency Local PDF 1.4 Builder (Supports Multi-Page Text & JPEG Image Pages)
+    function buildPDF(pages) {
+      const enc = new TextEncoder();
+      const parts = [];
+      let offset = 0;
+      const offsets = [0];
+
+      function pushStr(str) {
+        const bytes = enc.encode(str);
+        parts.push(bytes);
+        offset += bytes.length;
+      }
+      function pushBytes(bytes) {
+        parts.push(bytes);
+        offset += bytes.length;
+      }
+
+      pushStr('%PDF-1.4\n');
+      const catalogId = 1, pagesId = 2;
+      let nextId = 3;
+      const pageIds = [];
+
+      const prepared = pages.map(p => {
+        if (p.type === 'text') {
+          const contentBytes = enc.encode(p.stream);
+          const contentId = nextId++;
+          const pageId = nextId++;
+          pageIds.push(pageId);
+          return { type: 'text', contentId, pageId, contentBytes, width: p.width, height: p.height };
+        } else {
+          const imgId = nextId++;
+          const contentId = nextId++;
+          const pageId = nextId++;
+          pageIds.push(pageId);
+          return { type: 'image', imgId, contentId, pageId, ...p };
+        }
+      });
+
+      const fontId = nextId++;
+
+      offsets.push(offset);
+      pushStr(`${catalogId} 0 obj\n<< /Type /Catalog /Pages ${pagesId} 0 R >>\nendobj\n`);
+
+      offsets.push(offset);
+      pushStr(`${pagesId} 0 obj\n<< /Type /Pages /Kids [${pageIds.map(id => `${id} 0 R`).join(' ')}] /Count ${pageIds.length} >>\nendobj\n`);
+
+      for (const p of prepared) {
+        if (p.type === 'text') {
+          offsets.push(offset);
+          pushStr(`${p.contentId} 0 obj\n<< /Length ${p.contentBytes.length} >>\nstream\n`);
+          pushBytes(p.contentBytes);
+          pushStr(`\nendstream\nendobj\n`);
+
+          offsets.push(offset);
+          pushStr(`${p.pageId} 0 obj\n<< /Type /Page /Parent ${pagesId} 0 R /MediaBox [0 0 ${p.width} ${p.height}] /Resources << /Font << /F1 ${fontId} 0 R >> >> /Contents ${p.contentId} 0 R >>\nendobj\n`);
+        } else {
+          offsets.push(offset);
+          pushStr(`${p.imgId} 0 obj\n<< /Type /XObject /Subtype /Image /Width ${p.imgWidth} /Height ${p.imgHeight} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${p.jpegBytes.length} >>\nstream\n`);
+          pushBytes(p.jpegBytes);
+          pushStr(`\nendstream\nendobj\n`);
+
+          const streamBytes = enc.encode(`q ${p.drawW.toFixed(2)} 0 0 ${p.drawH.toFixed(2)} ${p.x.toFixed(2)} ${p.y.toFixed(2)} cm /Im0 Do Q`);
+          offsets.push(offset);
+          pushStr(`${p.contentId} 0 obj\n<< /Length ${streamBytes.length} >>\nstream\n`);
+          pushBytes(streamBytes);
+          pushStr(`\nendstream\nendobj\n`);
+
+          offsets.push(offset);
+          pushStr(`${p.pageId} 0 obj\n<< /Type /Page /Parent ${pagesId} 0 R /MediaBox [0 0 ${p.width} ${p.height}] /Resources << /XObject << /Im0 ${p.imgId} 0 R >> >> /Contents ${p.contentId} 0 R >>\nendobj\n`);
+        }
+      }
+
+      offsets.push(offset);
+      pushStr(`${fontId} 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>\nendobj\n`);
+
+      const xrefStart = offset;
+      const totalObjs = fontId;
+      pushStr(`xref\n0 ${totalObjs + 1}\n0000000000 65535 f \n`);
+      for (let i = 1; i <= totalObjs; i++) {
+        pushStr(`${String(offsets[i]).padStart(10, '0')} 00000 n \n`);
+      }
+      pushStr(`trailer\n<< /Size ${totalObjs + 1} /Root ${catalogId} 0 R >>\nstartxref\n${xrefStart}\n%%EOF`);
+      return new Blob(parts, { type: 'application/pdf' });
+    }
+
+    function escapePdfText(str) {
+      return str.replace(/[^\x20-\x7E]/g, '?').replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)');
+    }
+
+    function triggerDownload(blob, filename) {
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 5000);
+    }
+
+    // 9. Image to PDF (100% Local)
+    function updatePdfImageCount(input) {
+      const count = input.files ? input.files.length : 0;
+      document.getElementById('pdf-images-count').textContent = count === 0
+        ? 'No images selected'
+        : `${count} image${count > 1 ? 's' : ''} selected`;
+    }
+
+    async function imagesToPDF() {
+      const files = Array.from(document.getElementById('pdf-images').files || []);
+      if (!files.length) {
+        showToast('Please select at least one image.', true);
+        return;
+      }
+      const status = document.getElementById('img2pdf-status');
+      status.classList.remove('hidden');
+      status.textContent = 'Building PDF locally in your browser...';
+
+      try {
+        const pages = [];
+        const pageW = 595, pageH = 842, margin = 36;
+
+        for (const file of files) {
+          const dataUrl = await new Promise((res, rej) => {
+            const r = new FileReader();
+            r.onload = () => res(r.result);
+            r.onerror = rej;
+            r.readAsDataURL(file);
+          });
+          const img = await new Promise((res, rej) => {
+            const im = new Image();
+            im.onload = () => res(im);
+            im.onerror = rej;
+            im.src = dataUrl;
+          });
+
+          const canvas = document.createElement('canvas');
+          canvas.width = img.naturalWidth || img.width;
+          canvas.height = img.naturalHeight || img.height;
+          const ctx = canvas.getContext('2d');
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+          ctx.drawImage(img, 0, 0);
+
+          const jpegBlob = await new Promise(res => canvas.toBlob(res, 'image/jpeg', 0.88));
+          const jpegBytes = new Uint8Array(await jpegBlob.arrayBuffer());
+
+          const maxW = pageW - margin * 2, maxH = pageH - margin * 2;
+          const scale = Math.min(maxW / canvas.width, maxH / canvas.height);
+          const drawW = canvas.width * scale, drawH = canvas.height * scale;
+          const x = (pageW - drawW) / 2, y = (pageH - drawH) / 2;
+
+          pages.push({ type: 'image', width: pageW, height: pageH, imgWidth: canvas.width, imgHeight: canvas.height, jpegBytes, drawW, drawH, x, y });
+        }
+
+        const pdfBlob = buildPDF(pages);
+        triggerDownload(pdfBlob, 'images-to-pdf.pdf');
+        status.textContent = `Success! Downloaded images-to-pdf.pdf (${pages.length} page${pages.length > 1 ? 's' : ''}).`;
+        showToast('PDF downloaded!');
+      } catch (err) {
+        status.textContent = 'Error generating PDF. Please try smaller or different images.';
+        showToast('Failed to create PDF.', true);
+      }
+    }
+
+    // 10. Text to PDF (100% Local)
+    function textToPDF() {
+      const title = document.getElementById('pdf-title').value.trim();
+      const raw = document.getElementById('pdf-text').value;
+      if (!raw.trim() && !title) {
+        showToast('Please enter a title or text content.', true);
+        return;
+      }
+
+      const pageW = 595, pageH = 842, margin = 48, lineH = 18, maxChars = 84;
+      const lines = [];
+      if (title) {
+        lines.push(title.toUpperCase());
+        lines.push('');
+      }
+
+      raw.split(/\r?\n/).forEach(para => {
+        if (!para.trim()) {
+          lines.push('');
+          return;
+        }
+        const words = para.split(/\s+/);
+        let current = '';
+        for (const w of words) {
+          const next = current ? current + ' ' + w : w;
+          if (next.length > maxChars) {
+            if (current) lines.push(current);
+            current = w;
+          } else {
+            current = next;
+          }
+        }
+        if (current) lines.push(current);
+      });
+
+      const perPage = Math.floor((pageH - margin * 2) / lineH);
+      const pages = [];
+      for (let i = 0; i < lines.length; i += perPage) {
+        const slice = lines.slice(i, i + perPage);
+        let stream = 'BT\n';
+        let y = pageH - margin;
+        slice.forEach((line, idx) => {
+          const size = (i === 0 && title && idx === 0) ? 16 : 12;
+          stream += `/F1 ${size} Tf\n1 0 0 1 ${margin} ${y} Tm\n(${escapePdfText(line)}) Tj\n`;
+          y -= lineH;
+        });
+        stream += 'ET';
+        pages.push({ type: 'text', width: pageW, height: pageH, stream });
+      }
+
+      const pdfBlob = buildPDF(pages);
+      const safeName = (title || 'document').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'document';
+      triggerDownload(pdfBlob, safeName + '.pdf');
+
+      const status = document.getElementById('txt2pdf-status');
+      status.classList.remove('hidden');
+      status.textContent = `Success! Downloaded ${safeName}.pdf (${pages.length} page${pages.length > 1 ? 's' : ''}).`;
+      showToast('PDF downloaded!');
+    }
+
+    // Initialize defaults on load
+    window.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('dob-input').max = new Date().toISOString().split('T')[0];
+      renderFancyFonts();
+    });
+  </script>
+</body>
+</html>
