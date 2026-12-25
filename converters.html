@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Converters — Quicktoolhub</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: #f8fafc; color: #0f172a; }
+    header { background: #0f172a; color: #fff; padding: 1.5rem 1rem; text-align: center; }
+    nav a { color: #cbd5e1; margin: 0 0.6rem; text-decoration: none; font-size: 0.95rem; }
+    nav a:hover { color: #fff; }
+    main { max-width: 820px; margin: 1.5rem auto; padding: 0 1rem 3rem; display: grid; gap: 1rem; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.2rem; }
+    input, select, button { padding: 0.6rem 0.8rem; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 0.95rem; }
+    button { background: #2563eb; color: #fff; border: none; cursor: pointer; }
+    .row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.7rem; }
+    .result { margin-top: 0.7rem; font-weight: 600; color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Quicktoolhub Converters</h1>
+    <nav>
+      <a href="./">Home</a>
+      <a href="./calculators.html">Calculators</a>
+      <a href="./converters.html">Converters</a>
+      <a href="./about.html">About</a>
+    </nav>
+  </header>
+  <main>
+    <section class="card">
+      <h2>Length Converter</h2>
+      <div class="row">
+        <input type="number" id="lenVal" placeholder="Value" />
+        <select id="lenMode">
+          <option value="km2mi">KM to Miles</option>
+          <option value="mi2km">Miles to KM</option>
+          <option value="cm2in">CM to Inches</option>
+          <option value="in2cm">Inches to CM</option>
+        </select>
+        <button onclick="convertLen()">Convert</button>
+      </div>
+      <div class="result" id="lenOut"></div>
+    </section>
+  </main>
+  <script>
+    function convertLen() {
+      const v = parseFloat(document.getElementById("lenVal").value);
+      const mode = document.getElementById("lenMode").value;
+      if (isNaN(v)) return;
+      let res = 0, unit = "";
+      if (mode === "km2mi") { res = v * 0.621371; unit = "miles"; }
+      if (mode === "mi2km") { res = v * 1.60934; unit = "km"; }
+      if (mode === "cm2in") { res = v * 0.393701; unit = "in"; }
+      if (mode === "in2cm") { res = v * 2.54; unit = "cm"; }
+      document.getElementById("lenOut").textContent = `Result: ${res.toFixed(2)} ${unit}`;
+    }
+  </script>
+</body>
+</html>
